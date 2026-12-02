@@ -1,3 +1,4 @@
+// Quiet light settles over the workbench before the day begins.
 import { deflateSync } from "node:zlib";
 import { mkdirSync, writeFileSync } from "node:fs";
 
